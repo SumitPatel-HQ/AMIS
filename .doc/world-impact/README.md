@@ -1,6 +1,6 @@
 # World impact work
 
-Source research: [AMIS world-impact feature research](../../.research/reference/amis-world-impact-research.md).
+Source research: [AMIS world-impact feature research](../reference/amis-world-impact-research.md).
 Each folder below is one ranked slice from that report, so the folder name tells you which letter it implements.
 
 ## Slices

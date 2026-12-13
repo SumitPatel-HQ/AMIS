@@ -1,8 +1,14 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "amis"
 version = "0.1.0"
 description = "AMIS: adaptive mission planning simulator for Earth observation satellites"
 requires-python = ">=3.11"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
 dependencies = [
     "fastapi>=0.116,<1",
     "uvicorn>=0.30,<1",

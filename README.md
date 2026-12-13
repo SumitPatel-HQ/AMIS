@@ -1,6 +1,6 @@
 <div align="center">
 
-![AMIS — Adaptive Mission Planning Simulator](frontend\public\Assets\AMIS-Orbital-Planning-Banner.png)
+![AMIS — Adaptive Mission Planning Simulator](frontend/public/Assets/AMIS-Orbital-Planning-Banner.png)
 
 # AMIS · Adaptive Mission Planning Simulator
 

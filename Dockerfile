@@ -2,7 +2,7 @@ FROM python:3.11-slim
 
 WORKDIR /app
 
-COPY pyproject.toml ./
+COPY pyproject.toml LICENSE ./
 COPY amis ./amis
 COPY migrations ./migrations
 COPY alembic.ini ./
